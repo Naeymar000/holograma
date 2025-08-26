@@ -1,0 +1,56 @@
+
+                                body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #00000a;
+    color: #fff;
+    font-family: 'Courier New', Courier, monospace;
+}
+#info {
+    position: absolute;
+    top: 20px;
+    width: 100%;
+    text-align: center;
+    z-index: 100;
+    display:block;
+    font-size: 1.5em;
+    text-shadow: 0 0 5px #ff00ff, 0 0 10px #ff00ff, 0 0 15px #ff00ff;
+}
+#instructions {
+    position: absolute;
+    bottom: 70px;
+    width: 100%;
+    text-align: center;
+    z-index: 100;
+    display:block;
+    font-size: 1em;
+    color: #aaa;
+}
+canvas {
+    display: block;
+}
+
+#toggleButton {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    padding: 10px 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 1em;
+    color: #ff00ff;
+    background-color: rgba(0, 0, 10, 0.5);
+    border: 1px solid #ff00ff;
+    border-radius: 5px;
+    cursor: pointer;
+    outline: none;
+    box-shadow: 0 0 5px #ff00ff, 0 0 10px #ff00ff inset;
+    transition: all 0.3s ease;
+}
+
+#toggleButton:hover {
+    background-color: rgba(255, 0, 255, 0.2);
+    box-shadow: 0 0 8px #ff00ff, 0 0 15px #ff00ff inset, 0 0 15px #ff00ff;
+}
+                            
